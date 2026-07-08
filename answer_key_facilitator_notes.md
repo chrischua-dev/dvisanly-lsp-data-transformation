@@ -16,26 +16,26 @@ Answer checks:
 - Placeholder/no-contact values after grouping: 21
 - Rows with usable phone contact after filtering placeholders: 9
 
-## Exercise 2: Smart campus energy log
+## Exercise 2: Smart campus energy log — numerical range categorisation
 Dataset: `exercise2_campus_energy_transform.csv`
 
 Scenario:
-Facilities exported a campus energy log. The `Meter_ID` field contains a prefix, but there is no explicit equipment category field. Students must transform the data before meaningful category-level analysis is possible.
+Facilities exported a campus energy log. Students need to transform the numerical `Energy_kWh` field into an `Energy Usage Band` so they can visualise energy readings by range instead of looking at raw numbers one by one.
 
 Suggested transformations:
-1. Create calculated field `Equipment Category` from the first two characters of `Meter_ID`:
-   - AC → Air-conditioning
-   - LT → Lighting
-   - PC → Computer / plug load
-   - EV → EV charging
-2. Aggregate `Energy_kWh` by Equipment Category to find the highest total energy use.
-3. Aggregate `Energy_kWh` by Location to find the top 3 locations.
-4. Calculate the average `Energy_kWh` per reading by Equipment Category.
+1. Create calculated field `Energy Usage Band` from the numerical value `Energy_kWh`:
+   - `< 25` → Low
+   - `25 to < 50` → Moderate
+   - `50 to < 70` → High
+   - `>= 70` → Very High
+2. Plot count of records by `Energy Usage Band` using a bar chart.
+3. Plot average `Energy_kWh` by `Energy Usage Band` to check whether the banding logic makes sense.
+4. Optional extension: filter to `High` and `Very High`, then identify which locations appear most often.
 
 Answer checks:
-- Equipment category counts: {'Computer / plug load': 25, 'Air-conditioning': 30, 'EV charging': 13, 'Lighting': 22}
-- Total energy by category: {'Computer / plug load': 822.4, 'Air-conditioning': 1755.0, 'EV charging': 601.7, 'Lighting': 382.6}
-- Highest total energy category: Air-conditioning (1755.0 kWh)
-- Top 3 locations by total energy: [('Engineering Block', 659.4), ('Sports Hall', 502.7), ('Auditorium', 494.3)]
-- Average energy per reading by category: {'Computer / plug load': 32.9, 'Air-conditioning': 58.5, 'EV charging': 46.28, 'Lighting': 17.39}
-- Highest average energy per reading category: Air-conditioning (58.5 kWh)
+- Band counts: {'Low (<25 kWh)': 25, 'Moderate (25–49.9 kWh)': 36, 'High (50–69.9 kWh)': 24, 'Very High (70+ kWh)': 5}
+- Average energy by band: {'Low (<25 kWh)': 17.77, 'Moderate (25–49.9 kWh)': 36.88, 'High (50–69.9 kWh)': 59.2, 'Very High (70+ kWh)': 73.78}
+- Average operating hours by band: {'Low (<25 kWh)': 2.48, 'Moderate (25–49.9 kWh)': 2.28, 'High (50–69.9 kWh)': 2.08, 'Very High (70+ kWh)': 3.0}
+- Most common band: Moderate (25–49.9 kWh) (36 readings)
+- Highest average energy band: Very High (70+ kWh) (73.78 kWh)
+- Top locations among High/Very High readings: [('Engineering Block', 6), ('Business School', 5), ('Sports Hall', 5)]
