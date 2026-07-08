@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>DVISANLY LSP: Data Transformation Revision</title>
+<style>
+:root{--bg:#f7f8fb;--ink:#172033;--muted:#5e6b85;--card:#fff;--line:#dfe5f0;--blue:#2357d6;--cyan:#03a9c9;--green:#12805c;--orange:#c66a00;--red:#b42318;--shadow:0 16px 42px rgba(23,32,51,.10);--radius:22px}*{box-sizing:border-box}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:radial-gradient(circle at top left,#e8f3ff,transparent 36rem),var(--bg);color:var(--ink);line-height:1.5}button,a.download{min-height:44px;border:0;border-radius:14px;padding:12px 16px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}button.primary,a.download{background:var(--blue);color:white}button.ghost{background:#eef3ff;color:#173a8a}.wrap{max-width:1180px;margin:0 auto;padding:28px}header.hero{background:linear-gradient(135deg,#10224d,#255be3 58%,#00a8c7);color:white;border-radius:30px;padding:42px;box-shadow:var(--shadow);position:relative;overflow:hidden}.hero:after{content:"";position:absolute;right:-80px;top:-80px;width:260px;height:260px;border-radius:50%;background:rgba(255,255,255,.12)}.eyebrow{font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:800;opacity:.86}h1{font-size:clamp(34px,5vw,64px);line-height:1.02;margin:12px 0}h2{font-size:clamp(26px,3vw,42px);line-height:1.1;margin:0 0 14px}h3{margin:0 0 10px;font-size:21px}p{margin:0 0 14px}.hero p{max-width:760px;font-size:20px;color:#eef6ff}.nav{position:sticky;top:0;z-index:10;background:rgba(247,248,251,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:12px 0;margin:22px -28px 0}.nav .inner{max-width:1180px;margin:0 auto;padding:0 28px;display:flex;flex-wrap:wrap;gap:10px}.nav a{color:#24406d;text-decoration:none;background:white;border:1px solid var(--line);padding:9px 12px;border-radius:999px;font-weight:700;font-size:14px}section{margin:28px 0}.grid{display:grid;gap:18px}.cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:0 8px 24px rgba(23,32,51,.06)}.big-card{padding:30px}.pill{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;background:#eef3ff;color:#173a8a;font-weight:800;font-size:13px}.stage{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:18px}.stage div{background:white;border:1px solid var(--line);border-radius:16px;padding:14px;text-align:center;font-weight:800;min-height:82px;display:flex;align-items:center;justify-content:center}.stage .active{background:#e8f7fb;border-color:#78d4e4;color:#005b6f}.concept{display:flex;gap:14px;align-items:flex-start}.icon{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-weight:900;flex:0 0 44px}.blue{background:#e9f0ff;color:var(--blue)}.green{background:#e6f7f0;color:var(--green)}.orange{background:#fff2df;color:var(--orange)}.red{background:#fff0ee;color:var(--red)}.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:16px;max-height:340px;background:white}table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:10px 12px;border-bottom:1px solid #edf1f7;text-align:left;white-space:nowrap}th{background:#f3f6fb;position:sticky;top:0;z-index:1}.quiz{display:grid;gap:12px}.option{display:block;width:100%;text-align:left;background:white;border:1px solid var(--line);color:var(--ink);font-weight:650}.option.correct{border-color:#0f8a5f;background:#e6f7f0}.option.wrong{border-color:#d92d20;background:#fff0ee}.feedback{font-weight:800;min-height:26px}.transform-box{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:center}.transform-box .arrow{font-size:30px;color:var(--blue);font-weight:900;text-align:center}code{background:#f1f4f9;border:1px solid #dfe5f0;padding:2px 6px;border-radius:7px}pre{background:#101828;color:#eef3ff;padding:18px;border-radius:16px;overflow:auto;font-size:14px}details{background:white;border:1px solid var(--line);border-radius:16px;padding:16px}summary{font-weight:900;cursor:pointer}.timeline{display:grid;gap:12px}.step{display:grid;grid-template-columns:52px 1fr;gap:14px;align-items:start}.num{width:44px;height:44px;border-radius:50%;background:#e9f0ff;color:var(--blue);display:grid;place-items:center;font-weight:900}.footer{color:var(--muted);font-size:13px;text-align:center;padding:30px}@media(max-width:850px){.cols-3,.cols-2,.stage,.transform-box{grid-template-columns:1fr}.transform-box .arrow{transform:rotate(90deg)}header.hero{padding:28px}.wrap{padding:18px}.nav{margin-left:-18px;margin-right:-18px}}
+</style></head><body><div class="wrap">
+<header class="hero"><div class="eyebrow">DVISANLY Learning Support Programme</div><h1>Data Transformation Revision</h1><p>A practical, interactive revision page for Lab 6: clean messy fields, combine files, create calculated fields, and turn raw data into insights.</p><div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:22px"><a class="download" download href="exercise1_student_contacts_messy.csv">⬇ Exercise 1 CSV</a><a class="download" download href="exercise2_purchase_history_transform.csv">⬇ Exercise 2 CSV</a></div></header>
+<nav class="nav"><div class="inner"><a href="#why">Why transform?</a><a href="#methods">Methods</a><a href="#quickcheck">Quick check</a><a href="#exercise1">Exercise 1</a><a href="#exercise2">Exercise 2</a><a href="#wrapup">Wrap-up</a></div></nav>
+<section id="why" class="card big-card"><span class="pill">From Seminar 6 notes</span><h2>Why do we transform data?</h2><div class="stage"><div>Collect</div><div>Clean</div><div>Explore</div><div class="active">Transform</div><div>Model</div><div>Present</div></div><div class="grid cols-3" style="margin-top:18px"><div class="concept"><div class="icon blue">1</div><div><h3>Not directly usable</h3><p>Numbers may be stored as text, e.g. values like 82% need the % removed and the type changed.</p></div></div><div class="concept"><div class="icon blue">2</div><div><h3>Different files</h3><p>Monthly rainfall files can be appended when they share the same columns.</p></div></div><div class="concept"><div class="icon blue">3</div><div><h3>Need better insight</h3><p>Regrouping or creating calculated fields can reveal patterns hidden in raw labels.</p></div></div></div><p style="margin-top:18px"><strong>Simple definition:</strong> data transformation means changing the shape, type, grouping, or structure of data so that it becomes easier to compare, analyse, model, or visualise.</p></section>
+<section id="methods"><div class="grid cols-3"><div class="card"><div class="icon green">G</div><h3>Group categories</h3><p>Combine labels that mean the same thing. Example: <code>n/a</code>, <code>Null</code>, <code>nil</code> → <strong>None</strong>.</p></div><div class="card"><div class="icon orange">A</div><h3>Append rows</h3><p>Put files with the same columns together. Example: March + April + May rainfall rows become one table.</p></div><div class="card"><div class="icon blue">ƒ</div><h3>Create calculated fields</h3><p>Use formulas to make new useful fields. Example: first two letters of <code>Product_ID</code> → product category.</p></div></div></section>
+<section class="card big-card"><h2>Transformation mini-demo</h2><div class="transform-box"><div><h3>Before</h3><pre>Product_ID: SK3137
+Price: 1596
+Year: 2021, Month: 3, Day: 14</pre></div><div class="arrow">→</div><div><h3>After</h3><pre>Product Category: SK Group
+Date: 14-03-2021
+Ready to group, filter and visualise</pre></div></div></section>
+<section id="quickcheck" class="card big-card"><h2>Quick check: Which transformation fits?</h2><p>Use this as a warm-up. Ask students to vote before clicking.</p><div class="quiz" id="quiz"></div></section>
+<section id="exercise1" class="card big-card"><span class="pill">Exercise 1 · 15–20 min</span><h2>Clean and group messy contact values</h2><div class="grid cols-2"><div><h3>Student task</h3><ol><li>Open <code>exercise1_student_contacts_messy.csv</code>.</li><li>Rename <code>Col0</code> to <code>Name</code>.</li><li>Group all no-contact placeholder values as <strong>None</strong>.</li><li>Convert <code>completion_rate</code> from text like <code>88%</code> into a numeric value.</li><li>Answer: how many records have no emergency contact after grouping?</li></ol><p><strong>Tool hints:</strong> Tableau Group / Calculated Field, or KNIME Rule Engine + Row Filter.</p></div><div><h3>Sample preview</h3><div class="table-wrap" id="contactTable"></div></div></div><details style="margin-top:16px"><summary>Facilitator answer / reveal after students try</summary><p>There are <strong>21</strong> records that should be grouped as no emergency contact. After filtering those placeholders away, <strong>9</strong> records have usable contact values.</p><pre>Typical placeholder set:
+None, n/a, NA, Null, empty, _, nil, -, n.a., Not Available,
+missing, 0, No contact, nill, unknown, blank</pre></details></section>
+<section id="exercise2" class="card big-card"><span class="pill">Exercise 2 · 20–25 min</span><h2>Create product categories with a calculated field</h2><div class="grid cols-2"><div><h3>Student task</h3><ol><li>Open <code>exercise2_purchase_history_transform.csv</code>.</li><li>Create <strong>Product Category</strong> from the first two characters of <code>Product_ID</code>.</li><li>Find the top 3 customers by total spend.</li><li>Find the top 3 customers by quantity purchased.</li><li>Find which product category has the highest average price.</li></ol><pre>IF LEFT([Product_ID],2) = 'FM' THEN 'FM Group'
+ELSEIF LEFT([Product_ID],2) = 'SK' THEN 'SK Group'
+ELSEIF LEFT([Product_ID],2) = 'TF' THEN 'TF Group'
+ELSE 'JS Group'
+END</pre></div><div><h3>Sample preview</h3><div class="table-wrap" id="purchaseTable"></div></div></div><details style="margin-top:16px"><summary>Facilitator answer / reveal after students try</summary><ul><li>Top spend: <strong>CST00012 ($22783), CST00007 ($22595), CST00003 ($17998)</strong></li><li>Top quantity: <strong>CST00012 (33), CST00007 (28), CST00003 (25)</strong></li><li>Highest average price category: <strong>FM Group</strong></li></ul></details></section>
+<section id="wrapup" class="card big-card"><h2>Wrap-up prompts</h2><div class="timeline"><div class="step"><div class="num">1</div><div><h3>What changed?</h3><p>Did we change values, data types, rows, columns, or the level of detail?</p></div></div><div class="step"><div class="num">2</div><div><h3>Why did it help?</h3><p>Could we answer a question that was difficult before transformation?</p></div></div><div class="step"><div class="num">3</div><div><h3>What chart fits?</h3><p>Counts and totals → bar chart. Relationships between two numerical variables → scatter plot. Percent distribution → pie chart only when categories are few.</p></div></div></div></section><div class="footer">Prepared for DVISANLY Lab 6 LSP · Based on Lab 6 workbook and Seminar 6 notes.</div></div>
+<script>
+const contactCSV = `Col0,Class,Age,emergency_contact,completion_rate,Campus_Zone
+Ari Tan,P1,19,87551234,88%,East
+Bella Koh,P1,18,None,76%,North
+Chong Wei,P2,20,n/a,91%,West
+Deepa Nair,P2,19,NA,64%,Central
+Ethan Lim,P1,18,91234567,82%,East
+Farah Aziz,P3,21,_,70%,North
+Grace Teo,P3,20,nil,95%,West
+Hadi Rahman,P2,19,empty,58%,Central
+Ivy Ng,P1,18,Null,85%,East
+Jun Hao,P2,20,98765432,79%,West
+Kai Xin,P3,19,-,67%,North
+Liyana,P1,18,N/A,73%,Central
+Marcus Lee,P2,21,92345678,90%,East
+Nur Aisyah,P3,20,none,61%,North
+Owen Goh,P1,19,Nil,88%,West
+Priya Kumar,P2,18,91112222,92%,Central
+Qistina,P3,21,n.a.,66%,East
+Ryan Chua,P1,20,Not Available,71%,North
+Siti Aminah,P2,19,96554433,84%,West
+Tara Wong,P3,18,missing,69%,Central
+Uma Devi,P1,20,0,75%,East
+Vincent Tan,P2,21,NA ,80%,North
+Wen Jie,P3,19,   ,63%,West
+Xin Yi,P1,18,94556677,87%,Central
+Yasmin,P2,20,No contact,72%,East
+Zach Ong,P3,21,nill,77%,North
+Amirul,P1,19,88889999,93%,West
+Beatrice,P2,18,unknown,60%,Central
+Clarence,P3,20,Nil ,74%,East
+Daphne,P1,21,95556666,86%,North
+`;
+const purchaseCSV = `Order_ID,Customer_ID,Product_ID,Quantity,Price,Channel
+ORD0001,CST00007,SK4941,1,610,Online
+ORD0002,CST00007,FM4322,2,1322,Online
+ORD0003,CST00007,SK1124,2,521,Partner
+ORD0004,CST00007,FM4401,2,1273,Online
+ORD0005,CST00007,SK4108,2,796,Retail
+ORD0006,CST00007,JS2552,3,439,Online
+ORD0007,CST00007,TF1397,2,982,Retail
+ORD0008,CST00007,FM1237,1,1194,Online
+ORD0009,CST00007,TF3038,1,1108,Partner
+ORD0010,CST00007,JS3485,1,364,Partner
+ORD0011,CST00007,JS3001,2,414,Retail
+ORD0012,CST00007,TF4608,2,801,Retail
+ORD0013,CST00003,SK4502,2,738,Online
+ORD0014,CST00003,SK2285,3,624,Retail
+ORD0015,CST00003,JS4454,1,297,Online
+ORD0016,CST00003,SK2164,2,687,Partner
+ORD0017,CST00003,FM4699,2,1562,Online
+ORD0018,CST00003,SK4718,1,420,Retail
+ORD0019,CST00003,SK2092,1,792,Partner
+ORD0020,CST00003,JS1717,3,445,Retail
+ORD0021,CST00003,FM4819,1,828,Online
+ORD0022,CST00003,SK1054,2,332,Retail
+ORD0023,CST00012,JS3331,2,366,Partner
+ORD0024,CST00012,SK2711,1,722,Partner
+ORD0025,CST00012,FM3936,1,1292,Partner
+ORD0026,CST00012,SK1629,2,715,Retail
+ORD0027,CST00012,TF3475,1,944,Retail
+ORD0028,CST00012,SK3349,1,690,Partner
+ORD0029,CST00012,SK2332,2,691,Online
+ORD0030,CST00012,FM3528,1,1195,Partner
+ORD0031,CST00012,FM2382,1,1479,Online
+ORD0032,CST00008,SK2938,1,649,Retail
+ORD0033,CST00004,FM3953,2,1068,Partner
+ORD0034,CST00003,TF2930,2,940,Retail
+ORD0035,CST00012,SK1208,1,732,Online
+ORD0036,CST00001,TF3504,1,1115,Partner
+ORD0037,CST00012,JS3162,2,636,Partner
+ORD0038,CST00007,SK2327,2,897,Retail
+ORD0039,CST00017,TF1027,1,868,Partner
+ORD0040,CST00011,JS2650,1,506,Partner
+ORD0041,CST00010,FM2718,3,1450,Retail
+ORD0042,CST00017,SK4404,1,659,Retail
+ORD0043,CST00004,FM2515,1,946,Online
+ORD0044,CST00010,SK2570,3,817,Partner
+ORD0045,CST00012,JS3477,1,308,Retail
+ORD0046,CST00017,SK1335,1,565,Online
+ORD0047,CST00003,SK4548,1,659,Partner
+ORD0048,CST00009,JS2122,2,527,Retail
+ORD0049,CST00009,JS3589,1,353,Partner
+ORD0050,CST00015,SK4331,2,754,Partner
+ORD0051,CST00007,SK4198,1,737,Partner
+ORD0052,CST00006,TF2751,1,970,Online
+ORD0053,CST00001,TF3805,2,901,Partner
+ORD0054,CST00010,JS1379,1,472,Partner
+ORD0055,CST00012,JS3673,1,583,Online
+ORD0056,CST00012,JS1307,1,497,Partner
+ORD0057,CST00002,TF2307,1,967,Online
+ORD0058,CST00017,JS4753,3,583,Partner
+ORD0059,CST00012,SK1643,2,675,Partner
+ORD0060,CST00003,FM1911,1,1462,Retail
+ORD0061,CST00006,SK1814,2,717,Partner
+ORD0062,CST00006,JS3291,3,449,Retail
+ORD0063,CST00010,JS4015,3,384,Online
+ORD0064,CST00005,JS1543,1,429,Retail
+ORD0065,CST00007,SK1692,3,786,Retail
+ORD0066,CST00010,SK4835,2,800,Partner
+ORD0067,CST00012,TF3908,2,719,Online
+ORD0068,CST00010,SK4873,2,689,Online
+ORD0069,CST00009,SK4979,2,416,Retail
+ORD0070,CST00007,TF2600,1,895,Retail
+ORD0071,CST00016,FM2614,2,1721,Retail
+ORD0072,CST00012,SK1113,2,740,Online
+ORD0073,CST00001,FM1756,2,591,Partner
+ORD0074,CST00004,SK3057,1,794,Partner
+ORD0075,CST00012,JS2466,1,495,Retail
+ORD0076,CST00006,TF2953,1,1018,Partner
+ORD0077,CST00012,JS4085,3,462,Partner
+ORD0078,CST00002,TF4804,3,728,Partner
+ORD0079,CST00011,FM4929,1,1227,Retail
+ORD0080,CST00018,FM1571,3,1448,Retail
+ORD0081,CST00001,TF4036,2,838,Retail
+ORD0082,CST00010,SK3036,2,900,Partner
+ORD0083,CST00003,SK3678,3,605,Online
+ORD0084,CST00012,TF3731,2,950,Retail
+ORD0085,CST00016,TF1832,1,608,Online
+ORD0086,CST00017,JS1362,2,387,Partner
+ORD0087,CST00010,FM3605,1,679,Online
+ORD0088,CST00001,FM3943,1,1574,Retail
+ORD0089,CST00011,FM1022,2,1162,Retail
+ORD0090,CST00010,FM4328,1,769,Retail
+ORD0091,CST00011,JS2697,3,447,Online
+ORD0092,CST00017,SK2972,3,968,Retail
+ORD0093,CST00004,SK1605,3,875,Partner
+ORD0094,CST00012,JS2786,3,492,Online
+ORD0095,CST00009,SK3717,1,691,Retail
+ORD0096,CST00011,TF1923,1,955,Retail
+`;
+function parseCSV(str){const lines=str.trim().split(new RegExp('\r?\n'));return lines.map(line=>{const out=[];let cur='',q=false;for(let i=0;i<line.length;i++){const ch=line[i];if(ch==='"')q=!q;else if(ch===','&&!q){out.push(cur);cur=''}else cur+=ch}out.push(cur);return out;});}
+function esc(s){return String(s).replace(/[&<>]/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[ch]));}
+function renderTable(id,csv,limit=9){const rows=parseCSV(csv);const head=rows[0];const body=rows.slice(1,limit+1);document.getElementById(id).innerHTML='<table><thead><tr>'+head.map(h=>`<th>${esc(h)}</th>`).join('')+'</tr></thead><tbody>'+body.map(r=>'<tr>'+r.map(c=>`<td>${esc(c)}</td>`).join('')+'</tr>').join('')+'</tbody></table>';}
+renderTable('contactTable', contactCSV);renderTable('purchaseTable', purchaseCSV);
+const questions=[{q:'A field contains values like 82%, 73%, 91% but Tableau reads them as text. What transformation is needed?',opts:['Append rows','Convert data type / remove %','Join files','Create a pie chart'],ans:1,why:'Remove the % symbol and convert the field into a numeric measure.'},{q:'March, April and May rainfall files have the same columns. What should you do before analysing all three months together?',opts:['Append / concatenate / union','Group categories','Remove all rows','Use only March'],ans:0,why:'Same columns + more observations means append rows.'},{q:'Product IDs start with FM, SK, TF or JS. You want category-level insights. What transformation fits best?',opts:['Calculated field from left characters','Change chart colour only','Rename the dataset','Delete Product_ID'],ans:0,why:'A calculated field can derive Product Category from the first two letters.'}];
+const quiz=document.getElementById('quiz');questions.forEach((qq,idx)=>{const box=document.createElement('div');box.className='card';box.innerHTML=`<h3>Q${idx+1}. ${qq.q}</h3><div class="feedback"></div>`;qq.opts.forEach((o,i)=>{const b=document.createElement('button');b.className='option';b.textContent=o;b.onclick=()=>{[...box.querySelectorAll('button')].forEach(x=>x.disabled=true);b.classList.add(i===qq.ans?'correct':'wrong');box.querySelectorAll('button')[qq.ans].classList.add('correct');box.querySelector('.feedback').textContent=(i===qq.ans?'Correct. ':'Not quite. ')+qq.why;};box.appendChild(b);});quiz.appendChild(box);});
+</script></body></html>
