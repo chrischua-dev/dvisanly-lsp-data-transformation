@@ -16,17 +16,26 @@ Answer checks:
 - Placeholder/no-contact values after grouping: 21
 - Rows with usable phone contact after filtering placeholders: 9
 
-## Exercise 2: Purchase history transformation
-Dataset: `exercise2_purchase_history_transform.csv`
+## Exercise 2: Smart campus energy log
+Dataset: `exercise2_campus_energy_transform.csv`
+
+Scenario:
+Facilities exported a campus energy log. The `Meter_ID` field contains a prefix, but there is no explicit equipment category field. Students must transform the data before meaningful category-level analysis is possible.
 
 Suggested transformations:
-1. Create calculated field `Product Category` from first two characters of `Product_ID`.
-2. Aggregate by Customer_ID for total spend and total quantity.
-3. Aggregate by Product Category for count/average price.
+1. Create calculated field `Equipment Category` from the first two characters of `Meter_ID`:
+   - AC → Air-conditioning
+   - LT → Lighting
+   - PC → Computer / plug load
+   - EV → EV charging
+2. Aggregate `Energy_kWh` by Equipment Category to find the highest total energy use.
+3. Aggregate `Energy_kWh` by Location to find the top 3 locations.
+4. Calculate the average `Energy_kWh` per reading by Equipment Category.
 
 Answer checks:
-- Top 3 customers by total spend: [('CST00012', 22783), ('CST00007', 22595), ('CST00003', 17998)]
-- Top 3 customers by quantity purchased: [('CST00012', 33), ('CST00007', 28), ('CST00003', 25)]
-- Product category counts: {'SK Group': 35, 'FM Group': 20, 'JS Group': 23, 'TF Group': 18}
-- Average price by category: {'SK Group': 698.94, 'FM Group': 1212.1, 'JS Group': 449.35, 'TF Group': 905.94}
-- Highest average price category: ('FM Group', 1212.1)
+- Equipment category counts: {'Computer / plug load': 25, 'Air-conditioning': 30, 'EV charging': 13, 'Lighting': 22}
+- Total energy by category: {'Computer / plug load': 822.4, 'Air-conditioning': 1755.0, 'EV charging': 601.7, 'Lighting': 382.6}
+- Highest total energy category: Air-conditioning (1755.0 kWh)
+- Top 3 locations by total energy: [('Engineering Block', 659.4), ('Sports Hall', 502.7), ('Auditorium', 494.3)]
+- Average energy per reading by category: {'Computer / plug load': 32.9, 'Air-conditioning': 58.5, 'EV charging': 46.28, 'Lighting': 17.39}
+- Highest average energy per reading category: Air-conditioning (58.5 kWh)

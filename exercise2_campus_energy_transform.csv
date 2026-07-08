@@ -1,0 +1,91 @@
+﻿Record_ID,Meter_ID,Location,Day,Period,Operating_Hours,Energy_kWh
+REC0001,PC-307,Sports Hall,Thu,Weekday,2.5,30.1
+REC0002,AC-799,Business School,Sat,Weekend,2.5,55.4
+REC0003,EV-865,Auditorium,Sat,Weekend,1,53.5
+REC0004,PC-974,Sports Hall,Tue,Weekday,1.5,21.7
+REC0005,AC-594,Auditorium,Wed,Weekday,1,58.7
+REC0006,EV-400,Engineering Block,Fri,Weekday,1,56.8
+REC0007,PC-575,Design Studio,Sun,Weekend,2.5,27.6
+REC0008,PC-305,Library,Wed,Weekday,1.5,41.5
+REC0009,EV-493,Auditorium,Fri,Weekday,1,40.6
+REC0010,AC-661,Library,Mon,Weekday,2.5,57.5
+REC0011,AC-710,Engineering Block,Sun,Weekend,1,52.2
+REC0012,EV-823,Lab Wing,Fri,Weekday,1,42.8
+REC0013,AC-198,Sports Hall,Sun,Weekend,2,64.0
+REC0014,LT-926,Auditorium,Wed,Weekday,3,19.0
+REC0015,LT-499,Library,Mon,Weekday,1,18.3
+REC0016,EV-735,Lab Wing,Mon,Weekday,3,45.0
+REC0017,AC-725,Library,Sat,Weekend,2,71.4
+REC0018,EV-267,Engineering Block,Wed,Weekday,1.5,45.2
+REC0019,EV-168,Library,Mon,Weekday,3,56.1
+REC0020,AC-383,Lab Wing,Sun,Weekend,2,34.3
+REC0021,PC-660,Auditorium,Mon,Weekday,2.5,46.8
+REC0022,AC-339,Business School,Sun,Weekend,3,77.6
+REC0023,LT-495,Auditorium,Fri,Weekday,3,20.2
+REC0024,EV-167,Business School,Sat,Weekend,1,29.9
+REC0025,AC-506,Sports Hall,Wed,Weekday,2.5,67.5
+REC0026,LT-772,Lab Wing,Tue,Weekday,1,19.3
+REC0027,LT-831,Engineering Block,Mon,Weekday,1,20.7
+REC0028,AC-851,Business School,Mon,Weekday,3,59.3
+REC0029,EV-845,Business School,Sun,Weekend,1,50.1
+REC0030,AC-596,Engineering Block,Thu,Weekday,4,71.3
+REC0031,PC-450,Business School,Tue,Weekday,2,33.2
+REC0032,LT-790,Lab Wing,Sun,Weekend,3,18.3
+REC0033,PC-432,Canteen,Sun,Weekend,4,33.0
+REC0034,AC-938,Lab Wing,Sun,Weekend,1,47.9
+REC0035,PC-514,Library,Sun,Weekend,2,41.0
+REC0036,AC-403,Sports Hall,Tue,Weekday,3,63.8
+REC0037,AC-831,Auditorium,Sat,Weekend,2,44.3
+REC0038,PC-579,Canteen,Mon,Weekday,1,26.0
+REC0039,PC-627,Engineering Block,Sun,Weekend,4,34.5
+REC0040,EV-878,Engineering Block,Tue,Weekday,2.5,44.0
+REC0041,PC-804,Engineering Block,Sun,Weekend,2.5,30.0
+REC0042,LT-879,Sports Hall,Sun,Weekend,2.5,14.5
+REC0043,AC-711,Canteen,Sun,Weekend,4,76.8
+REC0044,AC-940,Lab Wing,Tue,Weekday,2,71.8
+REC0045,AC-211,Canteen,Sun,Weekend,4,30.6
+REC0046,LT-239,Lab Wing,Mon,Weekday,3,15.2
+REC0047,PC-578,Engineering Block,Thu,Weekday,2.5,27.0
+REC0048,PC-593,Sports Hall,Tue,Weekday,1,32.6
+REC0049,AC-713,Sports Hall,Fri,Weekday,1.5,56.8
+REC0050,PC-208,Canteen,Sun,Weekend,4,21.6
+REC0051,PC-684,Lab Wing,Sun,Weekend,3,41.1
+REC0052,LT-533,Sports Hall,Wed,Weekday,1.5,22.7
+REC0053,PC-815,Business School,Fri,Weekday,1,25.5
+REC0054,LT-643,Library,Wed,Weekday,1.5,20.8
+REC0055,PC-975,Design Studio,Sat,Weekend,3,38.6
+REC0056,LT-756,Library,Sat,Weekend,2,15.1
+REC0057,EV-880,Auditorium,Sat,Weekend,2,62.9
+REC0058,AC-456,Design Studio,Tue,Weekday,3,62.3
+REC0059,AC-160,Design Studio,Thu,Weekday,4,38.0
+REC0060,EV-339,Lab Wing,Thu,Weekday,1.5,38.4
+REC0061,PC-696,Engineering Block,Sun,Weekend,2,37.6
+REC0062,AC-416,Auditorium,Fri,Weekday,2,50.9
+REC0063,LT-507,Sports Hall,Mon,Weekday,4,15.8
+REC0064,AC-904,Business School,Wed,Weekday,3,60.3
+REC0065,AC-462,Lab Wing,Fri,Weekday,2,67.6
+REC0066,PC-596,Canteen,Wed,Weekday,2.5,36.1
+REC0067,AC-874,Lab Wing,Wed,Weekday,4,49.6
+REC0068,LT-498,Canteen,Thu,Weekday,2.5,24.8
+REC0069,LT-395,Library,Wed,Weekday,4,13.8
+REC0070,AC-773,Sports Hall,Fri,Weekday,1.5,67.9
+REC0071,LT-307,Engineering Block,Mon,Weekday,1.5,11.6
+REC0072,LT-934,Library,Sat,Weekend,4,12.8
+REC0073,LT-934,Sports Hall,Fri,Weekday,3,15.8
+REC0074,PC-137,Auditorium,Tue,Weekday,1,42.9
+REC0075,PC-159,Design Studio,Wed,Weekday,3,34.6
+REC0076,AC-182,Engineering Block,Sat,Weekend,2,69.8
+REC0077,EV-686,Engineering Block,Thu,Weekday,3,36.4
+REC0078,PC-221,Canteen,Sun,Weekend,2.5,31.6
+REC0079,LT-555,Canteen,Thu,Weekday,4,20.5
+REC0080,AC-955,Canteen,Thu,Weekday,3,50.8
+REC0081,AC-457,Engineering Block,Mon,Weekday,1,66.2
+REC0082,PC-827,Auditorium,Tue,Weekday,2.5,18.3
+REC0083,PC-687,Auditorium,Mon,Weekday,3,36.2
+REC0084,LT-782,Sports Hall,Thu,Weekday,2,16.5
+REC0085,LT-906,Canteen,Sun,Weekend,1,15.9
+REC0086,AC-204,Library,Wed,Weekday,1.5,54.3
+REC0087,PC-257,Design Studio,Sun,Weekend,1.5,33.3
+REC0088,LT-152,Canteen,Sat,Weekend,4,18.0
+REC0089,LT-660,Sports Hall,Tue,Weekday,1.5,13.0
+REC0090,AC-617,Engineering Block,Sat,Weekend,4,56.1
